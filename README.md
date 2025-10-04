@@ -17,3 +17,5 @@ A console-based **Java + MySQL** project built using **Maven** and **JDBC** to m
 1. Clone the repository  
    ```bash
    git clone https://github.com/Pragnya-Muchalambe/LibraryManagementSystem.git
+
+> Note: This project uses a MySQL database named `library_db` with a `books` table.
